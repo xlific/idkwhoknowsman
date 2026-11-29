@@ -5,12 +5,9 @@
 const PAPER = '/paper/whitepaper';
 
 /**
- * Manually built so the left rail doubles as the paper's own table of
- * contents, instead of a doc-nav sidebar on the left plus a separate
- * on-page TOC on the right.
- *
- * Each link's #anchor must match the {#anchor} at the end of a heading
- * in docs/whitepaper.md. If you rename a heading's anchor, change it here too.
+ * Interactive Google Docs-style left sidebar with collapsible section groups.
+ * Clicking a section header expands or collapses its subsections, and each
+ * link jumps directly to its matching {#anchor} in docs/whitepaper.md.
  */
 const sidebars = {
   tutorialSidebar: [
@@ -22,7 +19,7 @@ const sidebars = {
     },
     {
       type: 'html',
-      value: '<div class="sidebar-contents-label">Contents</div>',
+      value: '<div class="sidebar-contents-label">Document Outline</div>',
       defaultStyle: true,
     },
     {
@@ -36,14 +33,85 @@ const sidebars = {
       href: `${PAPER}#introduction`,
     },
     {
-      type: 'link',
+      type: 'category',
       label: '3.0 Problem: Security & Access',
-      href: `${PAPER}#problem`,
+      collapsible: true,
+      collapsed: true,
+      items: [
+        {
+          type: 'link',
+          label: '3.1 Extent of Bicycle Theft',
+          href: `${PAPER}#theft-extent`,
+        },
+        {
+          type: 'link',
+          label: '3.2 Mental & Emotional Well-Being',
+          href: `${PAPER}#mental-health`,
+        },
+        {
+          type: 'link',
+          label: '3.3 Financial Barriers & Access',
+          href: `${PAPER}#financial-barriers`,
+        },
+        {
+          type: 'link',
+          label: '3.4 Security Measure Limitations',
+          href: `${PAPER}#security-limitations`,
+        },
+        {
+          type: 'link',
+          label: '3.5 Underreporting & Data Gaps',
+          href: `${PAPER}#underreporting`,
+        },
+      ],
     },
     {
-      type: 'link',
+      type: 'category',
       label: '4.0 Proposed Improvements',
-      href: `${PAPER}#proposal`,
+      collapsible: true,
+      collapsed: true,
+      items: [
+        {
+          type: 'link',
+          label: '4.1 Overview of Proposal',
+          href: `${PAPER}#proposal-overview`,
+        },
+        {
+          type: 'link',
+          label: '4.2 Short-Term Bike Rental Program',
+          href: `${PAPER}#rental-program`,
+        },
+        {
+          type: 'link',
+          label: '4.3 Precedent: UA CAT Wheels',
+          href: `${PAPER}#cat-wheels`,
+        },
+        {
+          type: 'link',
+          label: '4.4 Lessons from HOPR Bike Share',
+          href: `${PAPER}#hopr-lessons`,
+        },
+        {
+          type: 'link',
+          label: '4.5 Implementation & Feasibility',
+          href: `${PAPER}#implementation`,
+        },
+        {
+          type: 'link',
+          label: '4.6 Parking Infrastructure Upgrades',
+          href: `${PAPER}#parking-infrastructure`,
+        },
+        {
+          type: 'link',
+          label: '4.7 Governed Parking Surveillance',
+          href: `${PAPER}#surveillance`,
+        },
+        {
+          type: 'link',
+          label: '4.8 Integrated System Strategy',
+          href: `${PAPER}#integration`,
+        },
+      ],
     },
     {
       type: 'link',
@@ -51,10 +119,23 @@ const sidebars = {
       href: `${PAPER}#conclusion`,
     },
     {
-      type: 'link',
+      type: 'category',
       label: '6.0 Appendix',
-      href: `${PAPER}#appendix`,
+      collapsible: true,
+      collapsed: true,
       className: 'sidebar-contents-minor',
+      items: [
+        {
+          type: 'link',
+          label: '6.1 Survey Methodology & Data',
+          href: `${PAPER}#survey-appendix`,
+        },
+        {
+          type: 'link',
+          label: '6.2 Team Division of Work',
+          href: `${PAPER}#division-of-work`,
+        },
+      ],
     },
     {
       type: 'link',
