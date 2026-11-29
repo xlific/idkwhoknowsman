@@ -7,11 +7,10 @@ const config = {
 
   future: {},
 
-  // Replace YOUR_GITHUB_USERNAME and YOUR_REPO_NAME below with your GitHub details
-  url: 'https://YOUR_GITHUB_USERNAME.github.io',
-  baseUrl: '/YOUR_REPO_NAME/',
-  organizationName: 'YOUR_GITHUB_USERNAME',
-  projectName: 'YOUR_REPO_NAME',
+  url: 'https://xlific.github.io',
+  baseUrl: '/idkwhoknowsman/',
+  organizationName: 'xlific',
+  projectName: 'idkwhoknowsman',
   trailingSlash: false,
   onBrokenLinks: 'throw',
 
@@ -61,7 +60,7 @@ const config = {
             label: 'Table of Contents',
           },
           {
-            href: 'https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME',
+            href: 'https://github.com/xlific/idkwhoknowsman',
             label: 'GitHub',
             position: 'right',
           },
