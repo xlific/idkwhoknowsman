@@ -1,116 +1,371 @@
 /**
- * Infima is Docusaurus's built-in framework for CSS. All the "ifm" variables are playing around 
- * with the Docusaurus presets. I've added the paper variables to give you more control over the
- * look of your document. Experiment with the different variables to see what happens.
+ * Custom editorial white paper theme for UCSB Campus Micromobility White Paper.
+ * Palette:
+ *   - Deep Marine Navy: #071B2B
+ *   - Ocean Teal:       #167D8D
+ *   - Ice Aqua:         #B9E4E8
+ *   - Soft Light Gray:  #EEEEEE
+ *   - Primary Surface:  #FFFFFF
  */
 
-/* Here's how you import Google Fonts. You can add whatever you like to establish your document's look */
-
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
-
-/* You can play around with the color scheme and fonts in this section of the document */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
   --paper-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --paper-sans: 'Source Sans 3', system-ui, -apple-system, sans-serif;
-  --paper-ink: #1c1e21;
-  --paper-muted: #606770;
-  --paper-rule: #e3e3e3;
-  --paper-inset: #f5f6f7;
-  --paper-accent: var(--ifm-color-primary);
- 
-  --ifm-color-primary: #2563eb;
-  --ifm-color-primary-dark: #1554e0;
-  --ifm-color-primary-darker: #1350d4;
-  --ifm-color-primary-darkest: #1042ae;
-  --ifm-color-primary-light: #3e75ed;
-  --ifm-color-primary-lighter: #4a7eee;
-  --ifm-color-primary-lightest: #7098f2;
- 
+
+  /* Custom brand palette */
+  --brand-navy: #071B2B;
+  --brand-teal: #167D8D;
+  --brand-aqua: #B9E4E8;
+  --brand-aqua-soft: rgba(185, 228, 232, 0.24);
+  --brand-gray: #EEEEEE;
+
+  --paper-ink: #071B2B;
+  --paper-body: #1E2D3A;
+  --paper-muted: #526575;
+  --paper-rule: #EEEEEE;
+  --paper-inset: #F6F9FA;
+  --paper-accent: #167D8D;
+
+  /* Infima primary teal ramp */
+  --ifm-color-primary: #167D8D;
+  --ifm-color-primary-dark: #136E7C;
+  --ifm-color-primary-darker: #116573;
+  --ifm-color-primary-darkest: #0D515C;
+  --ifm-color-primary-light: #1A8FA1;
+  --ifm-color-primary-lighter: #249EB1;
+  --ifm-color-primary-lightest: #B9E4E8;
+
+  /* Predominantly white background */
+  --ifm-background-color: #FFFFFF;
+  --ifm-background-surface-color: #FFFFFF;
+  --ifm-navbar-background-color: #FFFFFF;
+  --ifm-footer-background-color: #071B2B;
+
+  /* Typography */
   --ifm-font-family-base: var(--paper-serif);
   --ifm-heading-font-family: var(--paper-serif);
   --ifm-font-family-monospace: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
- 
-  --ifm-font-color-base: var(--paper-ink);
-  --ifm-background-color: #ffffff;
-  --ifm-navbar-background-color: #ffffff;
-  --ifm-footer-background-color: #1c1e21;
- 
-/** 
-  * Here is where you find the font sizes. The base font is set to 17 pixels, and the rest are defined in relation to it. 
-  * The rem ("root em") values are multipliers. Here's how to interpret them: the font size for heading 1 is twice as large as the
-  * base font. 
-  */
- 
-  --ifm-line-height-base: 1.75;
+  --ifm-font-color-base: var(--paper-body);
+  --ifm-heading-color: var(--brand-navy);
+
+  --ifm-line-height-base: 1.78;
   --ifm-font-size-base: 17px;
-  --ifm-h1-font-size: 2rem;
+  --ifm-h1-font-size: 2.1rem;
   --ifm-h2-font-size: 1.5rem;
-  --ifm-h3-font-size: 1.2rem;
+  --ifm-h3-font-size: 1.18rem;
   --ifm-heading-font-weight: 600;
   --ifm-heading-line-height: 1.3;
+  --ifm-link-color: var(--brand-teal);
+  --ifm-link-hover-color: var(--brand-navy);
+
+  --doc-sidebar-width: 300px;
 }
- 
-/* Docusaurus allows you to automatically switch to dark mode, so all the nerds can read in their preferred color scheme. This sets the colors for all these elements. */
- 
+
+/* Smooth scrolling when clicking sidebar sections & subsections */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Dark mode using the same marine navy + aqua palette */
 [data-theme='dark'] {
-  --paper-ink: #e3e3e3;
-  --paper-muted: #a8abb0;
-  --paper-rule: #3a3b3d;
-  --paper-inset: #2a2b2d;
-  --ifm-color-primary: #60a5fa;
-  --ifm-color-primary-dark: #3e92f9;
-  --ifm-color-primary-darker: #2e89f8;
-  --ifm-color-primary-darkest: #076deb;
-  --ifm-color-primary-light: #82b8fb;
-  --ifm-color-primary-lighter: #92c1fc;
-  --ifm-color-primary-lightest: #c5defd;
-  --ifm-background-color: #1b1b1d;
-  --ifm-navbar-background-color: #1b1b1d;
-  --ifm-footer-background-color: #242526;
-  --ifm-font-color-base: var(--paper-ink);
+  --paper-ink: #F2F7F8;
+  --paper-body: #DCE6EB;
+  --paper-muted: #9DB5C0;
+  --paper-rule: #163247;
+  --paper-inset: #0C2539;
+  --brand-aqua-soft: rgba(185, 228, 232, 0.12);
+
+  --ifm-color-primary: #B9E4E8;
+  --ifm-color-primary-dark: #97D6DC;
+  --ifm-color-primary-darker: #84CDD4;
+  --ifm-color-primary-darkest: #167D8D;
+  --ifm-color-primary-light: #CDEEF1;
+  --ifm-color-primary-lighter: #DFF5F7;
+  --ifm-color-primary-lightest: #FFFFFF;
+
+  --ifm-background-color: #071B2B;
+  --ifm-background-surface-color: #0C2539;
+  --ifm-navbar-background-color: #071B2B;
+  --ifm-footer-background-color: #04111C;
+  --ifm-font-color-base: var(--paper-body);
+  --ifm-heading-color: #FFFFFF;
 }
 
-/* Formatting rules for the byline */
-
-.byline {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2.5rem;
-  font-family: var(--paper-sans);
-  font-size: 0.92rem;
-  line-height: 1.4;
+/* ========================
+   Navbar
+   ======================== */
+.navbar {
+  border-bottom: 1px solid var(--paper-rule);
+  box-shadow: 0 1px 6px rgba(7, 27, 43, 0.04);
 }
-
-/* Sets the fonts for the navbar and footer titles as the defaut san serif font */
 
 .navbar__title,
+.navbar__link,
 .footer__title {
   font-family: var(--paper-sans);
 }
 
-/* Gets rid of the silly icons with the admonitions. If you'd like them to come back, just delete it. */
+.navbar__title {
+  color: var(--paper-ink);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: var(--ifm-color-primary);
+}
+
+/* ========================
+   Google Docs-Style Interactive Sidebar
+   ======================== */
+.theme-doc-sidebar-container {
+  background: #FFFFFF;
+  border-right: 1px solid var(--paper-rule) !important;
+}
+
+[data-theme='dark'] .theme-doc-sidebar-container {
+  background: #071B2B;
+}
+
+.theme-doc-sidebar-menu {
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  padding: 0.25rem 0.4rem 2rem;
+}
+
+.sidebar-paper-title > .menu__link {
+  background: transparent;
+  font-family: var(--paper-serif);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--paper-ink);
+  white-space: normal;
+  line-height: 1.35;
+  padding: 0.4rem 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 2px solid var(--brand-aqua);
+  border-radius: 0;
+}
+
+.sidebar-contents-label {
+  font-family: var(--paper-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--brand-teal);
+  padding: 0.45rem 0.6rem 0.35rem;
+}
+
+.theme-doc-sidebar-menu .menu__link,
+.theme-doc-sidebar-menu .menu__list-item-collapsible {
+  border-radius: 6px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.theme-doc-sidebar-menu .menu__link {
+  color: var(--paper-body);
+  font-weight: 500;
+  padding: 0.42rem 0.65rem;
+  line-height: 1.38;
+}
+
+.theme-doc-sidebar-menu .menu__link:hover,
+.theme-doc-sidebar-menu .menu__list-item-collapsible:hover {
+  background: var(--brand-aqua-soft);
+  color: var(--brand-navy);
+}
+
+[data-theme='dark'] .theme-doc-sidebar-menu .menu__link:hover,
+[data-theme='dark'] .theme-doc-sidebar-menu .menu__list-item-collapsible:hover {
+  color: #FFFFFF;
+}
+
+/* Nested subsection indentation & vertical guide line (Google Docs feel) */
+.theme-doc-sidebar-menu .menu__list .menu__list {
+  margin-left: 0.65rem;
+  padding-left: 0.55rem;
+  border-left: 2px solid var(--brand-aqua);
+  margin-top: 0.2rem;
+  margin-bottom: 0.35rem;
+}
+
+.theme-doc-sidebar-menu .menu__list .menu__list .menu__link {
+  font-size: 0.84rem;
+  font-weight: 400;
+  color: var(--paper-muted);
+  padding: 0.32rem 0.55rem;
+}
+
+.theme-doc-sidebar-menu .menu__list .menu__list .menu__link:hover {
+  color: var(--brand-teal);
+  background: var(--brand-gray);
+}
+
+[data-theme='dark'] .theme-doc-sidebar-menu .menu__list .menu__list .menu__link:hover {
+  background: var(--paper-inset);
+  color: var(--brand-aqua);
+}
+
+.sidebar-contents-minor > .menu__link,
+.sidebar-contents-minor > .menu__list-item-collapsible > .menu__link {
+  color: var(--paper-muted);
+  font-size: 0.87rem;
+}
+
+/* ========================
+   Article Typography & Layout
+   ======================== */
+.markdown {
+  max-width: 100%;
+}
+
+.markdown > h1:first-child {
+  color: var(--paper-ink);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid var(--brand-aqua);
+  margin-bottom: 1.25rem;
+}
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem 2.5rem;
+  font-family: var(--paper-sans);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--paper-muted);
+  padding: 0.85rem 1.15rem;
+  margin-bottom: 1.75rem;
+  background: var(--paper-inset);
+  border: 1px solid var(--paper-rule);
+  border-left: 3px solid var(--brand-teal);
+  border-radius: 6px;
+}
+
+.byline strong {
+  color: var(--paper-ink);
+}
+
+.markdown h2 {
+  margin-top: 2.85rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--paper-rule);
+  color: var(--paper-ink);
+  scroll-margin-top: 4.5rem;
+}
+
+.markdown h3 {
+  margin-top: 2rem;
+  color: var(--brand-teal);
+  scroll-margin-top: 4.5rem;
+}
+
+[data-theme='dark'] .markdown h3 {
+  color: var(--brand-aqua);
+}
+
+/* ========================
+   Admonitions (Callout Cards)
+   ======================== */
+.theme-admonition {
+  background: var(--brand-aqua-soft) !important;
+  border: 1px solid var(--brand-aqua) !important;
+  border-left: 4px solid var(--brand-teal) !important;
+  border-radius: 8px;
+  box-shadow: none;
+  padding: 1.1rem 1.35rem;
+  margin: 1.75rem 0;
+}
 
 .theme-admonition [class*='admonitionIcon'] {
   display: none;
 }
 
-/* Makes the content fill its container, which is set by the article rule below */
-
-.markdown {
-  max-width: 100%;
+.theme-admonition [class*='admonitionHeading'] {
+  font-family: var(--paper-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--paper-ink);
+  margin-bottom: 0.5rem;
 }
 
-/* Draws a rule and adds space above each new section heading */
+/* ========================
+   Figures, Images & Captions
+   ======================== */
+.markdown img {
+  display: block;
+  margin: 1.75rem auto 0.75rem;
+  background: #FFFFFF;
+  border: 1px solid var(--paper-rule);
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 3px 14px rgba(7, 27, 43, 0.06);
+}
 
-.markdown h2 {
-  margin-top: 2.75rem;
-  padding-top: 0.25rem;
+.markdown p:has(> strong:first-child) {
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--paper-muted);
+}
+
+/* ========================
+   Tables
+   ======================== */
+.markdown table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: var(--paper-sans);
+  font-size: 0.93rem;
+  border: 1px solid var(--paper-rule);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 0.75rem 0 1.75rem;
+}
+
+.markdown table thead tr {
+  background: var(--brand-navy);
+  color: #FFFFFF;
+}
+
+.markdown table th {
+  color: #FFFFFF;
+  font-weight: 600;
+  border: none;
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+}
+
+.markdown table td {
   border-top: 1px solid var(--paper-rule);
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  padding: 0.65rem 0.9rem;
+  vertical-align: top;
 }
 
-/* Establishes the formatting for the footnotes. */
+.markdown table tbody tr:nth-child(even) {
+  background: var(--paper-inset);
+}
 
+.markdown table tbody tr:hover {
+  background: var(--brand-aqua-soft);
+}
+
+/* ========================
+   Footnotes & References
+   ======================== */
 .footnotes {
   margin-top: 3rem;
   padding-top: 1rem;
@@ -119,30 +374,9 @@
   color: var(--paper-muted);
 }
 
-/* Makes the TOC a little more elegant by including a hover effect */
-
-.theme-doc-sidebar-menu .menu__link:hover {
-  background: var(--paper-inset);
-  color: var(--paper-ink);
-}
-
-/* Reformats the title from the Docusaurus defaults to de-emphasize its importance */
-
-.sidebar-paper-title > .menu__link {
-  background: transparent;
-  font-family: var(--paper-serif);
-  font-weight: 600;
-  font-size: 1rem;
-  color: var(--paper-ink);
-  white-space: normal;
-  line-height: 1.35;
-  padding-bottom: 0.6rem;
-  margin-bottom: 0.4rem;
-  border-bottom: 1px solid var(--paper-rule);
-}
-
-/* Allows you to print the document as a nice PDF */
-
+/* ========================
+   Print Stylesheet
+   ======================== */
 @media print {
   .navbar,
   .theme-doc-sidebar-container,
@@ -154,8 +388,6 @@
   .theme-back-to-top-button {
     display: none;
   }
-
-  /* Some stylistic fixes that override the Docusaurus defaults. */
 
   .main-wrapper,
   article {
@@ -170,7 +402,4 @@
   a {
     color: inherit;
   }
-
-  };
-  
-
+}
