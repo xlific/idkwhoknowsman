@@ -1,16 +1,17 @@
 // @ts-check
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: '107T Research Series',
-  tagline: 'Papers on issues of interest to Isla Vista residents',
-  favicon: 'img/zombie.svg',
+  title: 'UCSB Campus Micromobility White Paper',
+  tagline: 'Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara',
+  favicon: 'img/favicon.ico',
 
   future: {},
 
-  url: 'https://kennyofthesmith.github.io',
-  baseUrl: '/student_template/',
-  organizationName: 'kennyofthesmith',
-  projectName: 'student_template',
+  // Replace YOUR_GITHUB_USERNAME and YOUR_REPO_NAME below with your GitHub details
+  url: 'https://YOUR_GITHUB_USERNAME.github.io',
+  baseUrl: '/YOUR_REPO_NAME/',
+  organizationName: 'YOUR_GITHUB_USERNAME',
+  projectName: 'YOUR_REPO_NAME',
   trailingSlash: false,
   onBrokenLinks: 'throw',
 
@@ -41,7 +42,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/zombie.svg',
+      image: 'img/logo.svg',
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
@@ -49,8 +50,8 @@ const config = {
       navbar: {
         title: '107T White Paper Series',
         logo: {
-          alt: 'Series mark',
-          src: 'img/zombie.svg',
+          alt: 'IV Solutions mark',
+          src: 'img/logo.svg',
         },
         items: [
           {
@@ -60,7 +61,7 @@ const config = {
             label: 'Table of Contents',
           },
           {
-            href: 'https://github.com/facebook/docusaurus',
+            href: 'https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME',
             label: 'GitHub',
             position: 'right',
           },
