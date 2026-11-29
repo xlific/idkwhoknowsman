@@ -9,10 +9,10 @@ description: "A white paper examining bicycle theft, parking security limitation
 # Strengthening Campus Micromobility: Addressing Bicycle Theft and Temporary Transportation Access at UC Santa Barbara
 
 <div className="byline">
-<span><strong>[Author 1 Name]</strong><br/>IV Solutions, UC Santa Barbara</span>
-<span><strong>[Author 2 Name]</strong><br/>IV Solutions, UC Santa Barbara</span>
-<span><strong>[Author 3 Name]</strong><br/>IV Solutions, UC Santa Barbara</span>
-<span><strong>[Author 4 Name]</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Arya Pathak</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Kaelyn Macaraeg</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Nolan Suarez</strong><br/>IV Solutions, UC Santa Barbara</span>
+<span><strong>Alana Akbas</strong><br/>IV Solutions, UC Santa Barbara</span>
 </div>
 
 ## 1.0 Abstract {#abstract}
@@ -229,10 +229,10 @@ Complete the table below with each team member's full name and specific writing,
 
 | Team Member | Assigned White Paper Sections | Additional Contributions | 
 | ----- | ----- | ----- | 
-| **[Author 1 Name]** | \[e.g., Sections 1.0, 2.0, 3.1\] | \[e.g., Survey design, editing\] | 
-| **[Author 2 Name]** | \[e.g., Sections 3.2, 3.3, 3.4, 3.5\] | \[e.g., Literature review, IEEE citations\] | 
-| **[Author 3 Name]** | \[e.g., Sections 4.1, 4.2, 4.3, 4.4\] | \[e.g., Data analysis, chart integration\] | 
-| **[Author 4 Name]** | \[e.g., Sections 4.5, 4.6, 4.7, 4.8, 5.0\] | \[e.g., Docusaurus formatting, GitHub Pages deployment\] | 
+| **Arya Pathak** | \[e.g., Sections 1.0, 2.0, 3.1\] | \[e.g., Survey design, editing\] | 
+| **Kaelyn Macaraeg** | \[e.g., Sections 3.2, 3.3, 3.4, 3.5\] | \[e.g., Literature review, IEEE citations\] | 
+| **Nolan Suarez** | \[e.g., Sections 4.1, 4.2, 4.3, 4.4\] | \[e.g., Data analysis, chart integration\] | 
+| **Alana Akbas** | \[e.g., Sections 4.5, 4.6, 4.7, 4.8, 5.0\] | \[e.g., Docusaurus formatting, GitHub Pages deployment\] | 
 
 ## References {#references}
 
