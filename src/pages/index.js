@@ -145,10 +145,10 @@ export default function Home() {
             </div>
 
             <div className={styles.authorStrip}>
-              <span><strong>[Author 1 Name]</strong> · IV Solutions</span>
-              <span><strong>[Author 2 Name]</strong> · IV Solutions</span>
-              <span><strong>[Author 3 Name]</strong> · IV Solutions</span>
-              <span><strong>[Author 4 Name]</strong> · IV Solutions</span>
+              <span><strong>Arya Pathak</strong> · IV Solutions</span>
+              <span><strong>Kaelyn Macaraeg</strong> · IV Solutions</span>
+              <span><strong>Nolan Suarez</strong> · IV Solutions</span>
+              <span><strong>Alana Akbas</strong> · IV Solutions</span>
             </div>
           </div>
 
