@@ -224,9 +224,7 @@ To supplement institutional crime records and published research, IV Solutions a
 
 ### 6.2 Team Division of Work {#division-of-work}
 
-:::note[Submission Requirement — Fill In Before Publishing]
-Complete the table below with each team member's full name and specific writing, research, and design contributions before submitting your final GitHub Pages link.
-:::
+The table below outlines how the IV Solutions team divided writing, research, data analysis, and web production responsibilities for this white paper.
 
 | Team Member | Assigned White Paper Sections | Additional Contributions | 
 | ----- | ----- | ----- | 
