@@ -40,7 +40,7 @@ const sidebars = {
       items: [
         {
           type: 'link',
-          label: '3.1 Extent of Bicycle Theft',
+          label: '3.1 Extent of Bicycle Theft & Use',
           href: `${PAPER}#theft-extent`,
         },
         {
@@ -62,6 +62,11 @@ const sidebars = {
           type: 'link',
           label: '3.5 Underreporting & Data Gaps',
           href: `${PAPER}#underreporting`,
+        },
+        {
+          type: 'link',
+          label: '3.6 Survey Methodology & Limitations',
+          href: `${PAPER}#survey-methodology`,
         },
       ],
     },
@@ -127,7 +132,7 @@ const sidebars = {
       items: [
         {
           type: 'link',
-          label: '6.1 Survey Methodology & Data',
+          label: '6.1 Survey Summary Data',
           href: `${PAPER}#survey-appendix`,
         },
         {
